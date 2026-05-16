@@ -1,0 +1,419 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.container {
+  height: 95vh;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+}
+.grid-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 19% 18% 25% 19% 19%;
+  grid-template-rows: 12% 18% 14% 8% 9% 7% 8% 7% 5% 12%;
+  grid-template-areas:
+    "header header header header header"
+    "top-text top-text top-text top-text top-text"
+    "top-s . center . top-e"
+    ". left-top center right-top ."
+    "left left-top center right-top right"
+    "left left-bottom center right-top right"
+    "left left-bottom center right-bottom right"
+    "footer-i left-bottom center right-bottom right-t"
+    "footer-t footer-t center . bottom-i"
+    "footer footer footer footer footer";
+}
+
+.header {
+  grid-area: header;
+}
+.top-text {
+  grid-area: top-text;
+  position: relative;
+  margin-top: 20px;
+}
+.top-s {
+  grid-area: top-s;
+}
+.top-e {
+  grid-area: top-e;
+  display: flex;
+  justify-content: flex-end;
+}
+.left {
+  background-color: #fdb24c;
+  grid-area: left;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.left-top {
+  background-color: #efd5a7;
+  grid-area: left-top;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  /* margin-top: 50px;   */
+}
+.left-bottom {
+  background-color: #21b8b0;
+  grid-area: left-bottom;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.center {
+  background-color: #ffdd5b;
+  grid-area: center;
+  margin-top: 60px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.right-top {
+  background-color: #fe8639;
+  grid-area: right-top;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.right-bottom {
+  background-color: #009fee;
+  grid-area: right-bottom;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.right {
+  background-color: #77b68e;
+  grid-area: right;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.right-t {
+  grid-area: right-t;
+  text-align: center;
+}
+.bottom-i {
+  grid-area: bottom-i;
+  display: flex;
+  justify-content: flex-end;
+}
+.footer-i {
+  grid-area: footer-i;
+  font-size: 38px;
+}
+.footer-t {
+  grid-area: footer-t;
+}
+.footer {
+  grid-area: footer;
+  padding: 40px 0;
+}
+
+.logo {
+  width: 200px;
+  height: 60px;
+}
+.logo img {
+  width: 100%;
+  object-fit: cover;
+}
+hr {
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #d9d9d9 ; 
+  padding: 0;
+}
+
+.nav {
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+.ul {
+  gap: 40px;
+}
+ul li {
+  list-style: none;
+  font-size: 22px;
+  font-weight: 600;
+}
+ul li a {
+  text-decoration: none;
+  color: black;
+}
+.head-i {
+  gap: 15px;
+  align-items: center;
+}
+.center-logo {
+  width: 120px;
+  height: 100px;
+  position: absolute;
+  bottom: -115%;
+  left: 45%;
+}
+.center-logo img {
+  width: 100%;
+  object-fit: cover;
+}
+.i-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.4s;
+}
+.i-box:hover {
+  background-color: black;
+}
+
+.i-box:hover i {
+  color: white;
+}
+.i-box i {
+  color: black;
+  font-size: 22px;
+  transition: all 0.4s;
+}
+
+.top-text h2 {
+  font-size: 58px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.y-flw {
+  height: 70px;
+  width: 70px;
+  position: absolute;
+}
+.y-flw img,
+.p-flw img,
+.s-flw img {
+  width: 100%;
+  object-fit: cover;
+}
+.s-flw {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  top: 0;
+}
+
+.y-flw {
+  bottom: -25%;
+  left: 25%;
+}
+
+.p-flw {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.top-s p {
+  font-size: 16px;
+  font-weight: 500;
+  padding-bottom: 10px;
+}
+.top-s h4 {
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.ring-box {
+  width: 170px;
+  height: 100px;
+}
+
+.ring-box img {
+  object-fit: cover;
+  width: 100%;
+  animation: round 5s linear infinite;
+}
+
+.grid-l img,
+.grid-lt img,
+.grid-lb img,
+.grid-c img,
+.grid-rt img,
+.grid-rb img,
+.grid-r img {
+  object-fit: cover;
+  width: 100%;
+}
+.grid-l {
+  margin: auto;
+  width: 210px;
+}
+.grid-lt {
+  margin: auto;
+  width: 160px;
+}
+
+.grid-lb {
+  width: 220px;
+  margin: auto;
+}
+
+.grid-c {
+  margin: -20px;
+  width: 350px;
+}
+
+.grid-rt {
+  width: 200px;
+  margin: auto;
+}
+
+.grid-rb {
+  width: 180px;
+  margin: auto;
+}
+
+.grid-r {
+  width: 200px;
+  margin: auto;
+}
+
+.right-t h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.btm-i {
+  width: 70px;
+  height: 70px;
+}
+.btm-i img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.foot-topt p {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 40px;
+}
+.foot-wrap {
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.f-sign {
+  width: 280px;
+}
+.f-flw {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  left: 35%;
+  top: -20%;
+}
+.f-sign img,
+.f-flw img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.btn {
+  background-color: #fefefe;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  text-transform: uppercase;
+  box-shadow: 0 1px 2px 0px rgb(201, 198, 198);
+  cursor: pointer;
+}
+
+.btn i {
+  font-size: 20px;
+}
+
+.f-content {
+  gap: 20px;
+  align-items: center;
+}
+
+.f-num h2 {
+  font-size: 55px;
+  font-weight: 300;
+}
+.f-des {
+  flex-direction: column;
+  gap: 5px;
+}
+
+.f-des .f-smt p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.f-des .f-smt span {
+  padding: 0 5px;
+}
+
+.f-des .f-t h4 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.f-arbox {
+  width: 60px;
+  height: 60px;
+  background-color: black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.f-arbox i {
+  font-size: 24px;
+  color: white;
+}
+
+
+@keyframes round {
+  0%{
+    transform: rotateZ(0);
+  } 
+  50%{
+    transform: rotateZ(180deg);
+  }
+  100%{
+    transform: rotateZ(360deg);
+  }
+}
